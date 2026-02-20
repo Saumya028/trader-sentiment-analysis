@@ -45,4 +45,4 @@ Compared trader performance and behavior across sentiment regimes using:
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebook/analysis.ipynb
+jupyter notebook notebook/DS_Project.ipynb
